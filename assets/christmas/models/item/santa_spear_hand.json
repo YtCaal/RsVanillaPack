@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "christmas:item/santa_spear_in_hand"
+  }
+}

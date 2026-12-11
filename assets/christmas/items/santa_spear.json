@@ -1,0 +1,13 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": ["firstperson_righthand", "thirdperson_righthand", "firstperson_lefthand", "thirdperson_lefthand"],
+        "model": { "type": "minecraft:model", "model": "christmas:item/santa_spear_hand" }
+      }
+    ],
+    "fallback": { "type": "minecraft:model", "model": "christmas:item/santa_spear" }
+  }
+}
